@@ -1,0 +1,2 @@
+  CREATE_STREAM @0 {NAME:wrd T:Transactions SCOPE:uvm_test_top.e.a.seqr STREAM:608}
+  CREATE_STREAM @210 {NAME:rrd T:Transactions SCOPE:uvm_test_top.e.a.seqr STREAM:664}

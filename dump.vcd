@@ -1,0 +1,1001 @@
+$date
+Wed Aug  6 07:39:06 2025
+$end
+$version
+Riviera-PRO Version 2023.04.112.8911
+$end
+$timescale
+1 ns
+$end
+
+$scope module tb $end
+
+$scope module aif $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$var reg 1 # wr $end
+$var reg 8 $ addr [7:0] $end
+$var reg 8 % din [7:0] $end
+$var reg 1 & done $end
+$var reg 1 ' error $end
+$var reg 8 ( d_out [7:0] $end
+$upscope $end
+
+
+$scope module DUT $end
+$var wire 1 ) clk $end
+$var wire 1 * rst $end
+$var wire 1 + wr $end
+$var wire 8 , addr [7:0] $end
+$var wire 8 - din [7:0] $end
+$var wire 1 . done $end
+$var wire 8 / d_out [7:0] $end
+$var wire 1 0 error $end
+$var wire 1 1 cs $end
+$var wire 1 2 mosi_mst $end
+$var wire 1 3 ready $end
+$var wire 1 4 op_done $end
+$var wire 8 5 mosi_slv [7:0] $end
+
+$scope module DUT1 $end
+$var wire 1 6 clk $end
+$var wire 1 7 rst $end
+$var wire 1 8 wr $end
+$var wire 8 9 addr [7:0] $end
+$var wire 8 : din [7:0] $end
+$var wire 8 5 miso [7:0] $end
+$var wire 1 4 op_done $end
+$var wire 1 3 ready $end
+$var reg 1 ; cs $end
+$var reg 1 < mosi $end
+$var reg 8 = d_out [7:0] $end
+$var reg 1 > done $end
+$var reg 1 ? error $end
+$var reg 3 @ state [2:0] $end
+$var reg 17 A din_reg [16:0] $end
+$var integer 32 B count $end
+$var parameter 3 C idle [2:0] $end
+$var parameter 3 D load [2:0] $end
+$var parameter 3 E check_op [2:0] $end
+$var parameter 3 F send_data [2:0] $end
+$var parameter 3 G send_addr [2:0] $end
+$var parameter 3 H check_ready [2:0] $end
+$var parameter 3 I read_data [2:0] $end
+$var parameter 3 J raise_error [2:0] $end
+$upscope $end
+
+
+$scope module DUT2 $end
+$var wire 1 2 miso $end
+$var wire 1 1 cs $end
+$var wire 1 K clk $end
+$var wire 1 L rst $end
+$var reg 1 M ready $end
+$var reg 1 N op_done $end
+$var reg 8 O mosi [7:0] $end
+$var reg 16 P temp_reg [15:0] $end
+$var reg 8 Q data_reg [7:0] $end
+$var reg 8 R addr_reg [7:0] $end
+$var integer 32 S count $end
+$var reg 3 T state [2:0] $end
+$var parameter 3 U idle [2:0] $end
+$var parameter 3 V check_op [2:0] $end
+$var parameter 3 W write_mem [2:0] $end
+$var parameter 3 X read_addr [2:0] $end
+$var parameter 3 Y send_data [2:0] $end
+$upscope $end
+
+$upscope $end
+
+$upscope $end
+
+
+$scope module uvm_pkg $end
+$var integer 32 Z UVM_UNBOUNDED_CONNECTIONS $end
+$var reg 1 [ uvm_start_uvm_declarations $end
+$var integer 32 \ uvm_global_random_seed $end
+$var parameter 32 ] UVM_HDL_MAX_WIDTH [31:0] $end
+$var parameter 32 ^ UVM_STREAMBITS [31:0] $end
+$var parameter 32 _ UVM_RADIX [31:0] $end
+$var parameter 32 ` UVM_MACRO_NUMFLAGS [31:0] $end
+$var parameter 32 a UVM_DEFAULT [31:0] $end
+$var parameter 32 b UVM_ALL_ON [31:0] $end
+$var parameter 32 c UVM_FLAGS_ON [31:0] $end
+$var parameter 32 d UVM_FLAGS_OFF [31:0] $end
+$var parameter 32 e UVM_COPY [31:0] $end
+$var parameter 32 f UVM_NOCOPY [31:0] $end
+$var parameter 32 g UVM_COMPARE [31:0] $end
+$var parameter 32 h UVM_NOCOMPARE [31:0] $end
+$var parameter 32 i UVM_PRINT [31:0] $end
+$var parameter 32 j UVM_NOPRINT [31:0] $end
+$var parameter 32 k UVM_RECORD [31:0] $end
+$var parameter 32 l UVM_NORECORD [31:0] $end
+$var parameter 32 m UVM_PACK [31:0] $end
+$var parameter 32 n UVM_NOPACK [31:0] $end
+$var parameter 32 o UVM_PHYSICAL [31:0] $end
+$var parameter 32 p UVM_ABSTRACT [31:0] $end
+$var parameter 32 q UVM_READONLY [31:0] $end
+$var parameter 32 r UVM_NODEFPRINT [31:0] $end
+$var parameter 32 s UVM_MACRO_EXTRAS [31:0] $end
+$var parameter 32 t UVM_FLAGS [31:0] $end
+$var parameter 32 u UVM_UNPACK [31:0] $end
+$var parameter 32 v UVM_CHECK_FIELDS [31:0] $end
+$var parameter 32 w UVM_END_DATA_EXTRA [31:0] $end
+$var parameter 32 x UVM_START_FUNCS [31:0] $end
+$var parameter 32 y UVM_SET [31:0] $end
+$var parameter 32 z UVM_SETINT [31:0] $end
+$var parameter 32 { UVM_SETOBJ [31:0] $end
+$var parameter 32 | UVM_SETSTR [31:0] $end
+$var parameter 32 } UVM_END_FUNCS [31:0] $end
+$var parameter 32 ~ UVM_STR_CRC_POLYNOMIAL [31:0] $end
+$var parameter 32 !! UVM_STDOUT [31:0] $end
+$var parameter 32 "! UVM_LOG_UVM_RM_RECORD [31:0] $end
+$var parameter 32 #! UVM_LINE_WIDTH [31:0] $end
+$var parameter 32 $! UVM_NUM_LINES [31:0] $end
+$var parameter 32 %! UVM_SMALL_STRING [31:0] $end
+$var parameter 32 &! UVM_LARGE_STRING [31:0] $end
+
+$scope function uvm_hdl_check_path $end
+$var integer 32 '! uvm_hdl_check_path $end
+$upscope $end
+
+
+$scope function uvm_hdl_deposit $end
+$var reg 1024 (! value [1023:0] $end
+$var integer 32 )! uvm_hdl_deposit $end
+$upscope $end
+
+
+$scope function uvm_hdl_force $end
+$var reg 1024 *! value [1023:0] $end
+$var integer 32 +! uvm_hdl_force $end
+$upscope $end
+
+
+$scope task uvm_hdl_force_time $end
+$var reg 1024 ,! value [1023:0] $end
+$var time 64 -! force_time $end
+$upscope $end
+
+
+$scope function uvm_hdl_release_and_read $end
+$var reg 1024 .! value [1023:0] $end
+$var integer 32 /! uvm_hdl_release_and_read $end
+$upscope $end
+
+
+$scope function uvm_hdl_release $end
+$var integer 32 0! uvm_hdl_release $end
+$upscope $end
+
+
+$scope function uvm_hdl_read $end
+$var reg 1024 1! value [1023:0] $end
+$var integer 32 2! uvm_hdl_read $end
+$upscope $end
+
+
+$scope function uvm_dpi_get_next_arg_c $end
+$var integer 32 3! init $end
+$upscope $end
+
+
+$scope function uvm_dpi_get_tool_name_c $end
+$upscope $end
+
+
+$scope function uvm_dpi_get_tool_version_c $end
+$upscope $end
+
+
+$scope function uvm_dpi_get_next_arg $end
+$var integer 32 4! init $end
+$upscope $end
+
+
+$scope function uvm_dpi_get_tool_name $end
+$upscope $end
+
+
+$scope function uvm_dpi_get_tool_version $end
+$upscope $end
+
+
+$scope function uvm_dpi_regcomp $end
+$upscope $end
+
+
+$scope function uvm_dpi_regexec $end
+$var integer 32 5! uvm_dpi_regexec $end
+$upscope $end
+
+
+$scope function uvm_dpi_regfree $end
+$upscope $end
+
+
+$scope function uvm_re_match $end
+$var integer 32 6! uvm_re_match $end
+$upscope $end
+
+
+$scope function uvm_dump_re_cache $end
+$upscope $end
+
+
+$scope function uvm_glob_to_re $end
+$upscope $end
+
+
+$scope function uvm_revision_string $end
+$upscope $end
+
+
+$scope function uvm_radix_to_string $end
+$var integer 32 7! radix $end
+$upscope $end
+
+
+$scope function uvm_instance_scope $end
+$var reg 8 8! c [7:0] $end
+$var integer 32 9! pos $end
+
+$scope begin 1unnblk $end
+$var integer 32 :! dot_pos $end
+$var integer 32 ;! slash_cnt $end
+$var integer 32 <! slash_pos $end
+$upscope $end
+
+$upscope $end
+
+
+$scope function uvm_oneway_hash $end
+$var integer 32 =! seed $end
+$var integer 32 >! uvm_oneway_hash $end
+$var reg 1 ?! msb $end
+$var reg 8 @! current_byte [7:0] $end
+$var reg 32 A! crc1 [31:0] $end
+$upscope $end
+
+
+$scope function uvm_create_random_seed $end
+$var integer 32 B! uvm_create_random_seed $end
+$upscope $end
+
+
+$scope function uvm_object_value_str $end
+$upscope $end
+
+
+$scope function uvm_leaf_scope $end
+$var reg 8 C! scope_separator [7:0] $end
+$var reg 8 D! bracket_match [7:0] $end
+$var integer 32 E! pos $end
+$var integer 32 F! bmatches $end
+$upscope $end
+
+
+$scope function get_radix_string_global $end
+$var integer 32 G! radix $end
+$upscope $end
+
+
+$scope function uvm_bitstream_to_string $end
+$var reg 4096 H! value [4095:0] $end
+$var integer 32 I! size $end
+$var integer 32 J! radix $end
+
+$scope begin 24unnblk $end
+$var reg 4096 K! _t [4095:0] $end
+$upscope $end
+
+$upscope $end
+
+
+$scope function uvm_integral_to_string $end
+$var reg 64 L! value [63:0] $end
+$var integer 32 M! size $end
+$var integer 32 N! radix $end
+
+$scope begin 26unnblk $end
+$var reg 64 O! _t [63:0] $end
+$upscope $end
+
+$upscope $end
+
+
+$scope function uvm_vector_to_string $end
+$var reg 4096 P! value [4095:0] $end
+$var integer 32 Q! size $end
+$var integer 32 R! radix $end
+$upscope $end
+
+
+$scope function uvm_get_array_index_int $end
+$var reg 1 S! is_wildcard $end
+$var integer 32 T! uvm_get_array_index_int $end
+$var integer 32 U! i $end
+$upscope $end
+
+
+$scope function uvm_get_array_index_string $end
+$var reg 1 V! is_wildcard $end
+$var integer 32 W! i $end
+$upscope $end
+
+
+$scope function uvm_is_array $end
+$var reg 1 X! uvm_is_array $end
+$upscope $end
+
+
+$scope function uvm_has_wildcard $end
+$upscope $end
+
+
+$scope function m_uvm_string_queue_join $end
+$upscope $end
+
+
+$scope task run_test $end
+$upscope $end
+
+
+$scope function global_stop_request $end
+$upscope $end
+
+
+$scope function set_global_timeout $end
+$var time 64 Y! timeout $end
+$var reg 1 Z! overridable $end
+$upscope $end
+
+
+$scope function set_global_stop_timeout $end
+$var time 64 [! timeout $end
+$upscope $end
+
+
+$scope function uvm_get_report_object $end
+$upscope $end
+
+
+$scope function uvm_report_enabled $end
+$var integer 32 \! verbosity $end
+$var reg 2 ]! severity $end
+$var integer 32 ^! uvm_report_enabled $end
+$upscope $end
+
+
+$scope function uvm_report $end
+$var reg 2 _! severity $end
+$var integer 32 `! verbosity $end
+$var integer 32 a! line $end
+$var reg 1 b! report_enabled_checked $end
+$upscope $end
+
+
+$scope function m__uvm_report_dpi $end
+$var integer 32 c! severity $end
+$var integer 32 d! verbosity $end
+$var integer 32 e! line $end
+$upscope $end
+
+
+$scope function uvm_report_info $end
+$var integer 32 f! verbosity $end
+$var integer 32 g! line $end
+$var reg 1 h! report_enabled_checked $end
+$upscope $end
+
+
+$scope function uvm_report_warning $end
+$var integer 32 i! verbosity $end
+$var integer 32 j! line $end
+$var reg 1 k! report_enabled_checked $end
+$upscope $end
+
+
+$scope function uvm_report_error $end
+$var integer 32 l! verbosity $end
+$var integer 32 m! line $end
+$var reg 1 n! report_enabled_checked $end
+$upscope $end
+
+
+$scope function uvm_report_fatal $end
+$var integer 32 o! verbosity $end
+$var integer 32 p! line $end
+$var reg 1 q! report_enabled_checked $end
+$upscope $end
+
+
+$scope function uvm_process_report_message $end
+$upscope $end
+
+
+$scope function uvm_string_to_severity $end
+$var reg 2 r! sev $end
+$var reg 1 s! uvm_string_to_severity $end
+$upscope $end
+
+
+$scope function uvm_string_to_action $end
+$upscope $end
+
+
+$scope function set_config_int $end
+$var reg 4096 t! value [4095:0] $end
+$upscope $end
+
+
+$scope function set_config_object $end
+$var reg 1 u! clone $end
+$upscope $end
+
+
+$scope function set_config_string $end
+$upscope $end
+
+
+$scope function uvm_is_match $end
+$var reg 1 v! uvm_is_match $end
+$upscope $end
+
+
+$scope function uvm_string_to_bits $end
+$var reg 115200 w! uvm_string_to_bits [115199:0] $end
+$upscope $end
+
+
+$scope function uvm_bits_to_string $end
+$var reg 115200 x! str [115199:0] $end
+$upscope $end
+
+
+$scope task uvm_wait_for_nba_region $end
+$var integer 32 y! nba $end
+$var integer 32 z! next_nba $end
+$upscope $end
+
+
+$scope function uvm_split_string $end
+$upscope $end
+
+
+$scope function uvm_hdl_concat2string $end
+$upscope $end
+
+$upscope $end
+
+
+$scope module std $end
+
+$scope function randomize $end
+$var reg 1 {! randomize $end
+$upscope $end
+
+$upscope $end
+
+
+$scope module UnitScopePackage_1 $end
+$upscope $end
+
+$enddefinitions $end
+$dumpvars
+0!
+x"
+x#
+bx $
+bx %
+x&
+x'
+bx (
+0)
+x*
+x+
+bx ,
+bx -
+x.
+bx /
+x0
+x1
+x2
+x3
+x4
+bx 5
+06
+x7
+x8
+bx 9
+bx :
+x;
+x<
+bx =
+x>
+x?
+bx @
+bx A
+b0 B
+b0 C
+b1 D
+b10 E
+b11 F
+b100 G
+b101 H
+b110 I
+b111 J
+0K
+xL
+xM
+xN
+bx O
+b0 P
+b0 Q
+b0 R
+b0 S
+bx T
+b0 U
+b1 V
+b10 W
+b11 X
+b100 Y
+b11111111111111111111111111111111 Z
+1[
+b1000011111110111011111100011111 \
+b10000000000 ]
+b1000000000000 ^
+b1111000000000000000000000000 _
+b10001 `
+b10101010101 a
+b101010101 b
+b101010101 c
+b0 d
+b1 e
+b10 f
+b100 g
+b1000 h
+b10000 i
+b100000 j
+b1000000 k
+b10000000 l
+b100000000 m
+b1000000000 n
+b10000000000000 o
+b100000000000000 p
+b1000000000000000 q
+b10000000000000000 r
+b100000000000000000 s
+b100000000000000001 t
+b100000000000000010 u
+b100000000000000011 v
+b100000000000000100 w
+b100000000000000101 x
+b100000000000000110 y
+b100000000000000110 z
+b100000000000000111 {
+b100000000000001000 |
+b100000000000001000 }
+b100110000010001110110110110 ~
+b1 !!
+b1000010 "!
+b1111000 #!
+b1111000 $!
+b1110111111 %!
+b11100000111111111 &!
+b0 '!
+bx (!
+b0 )!
+bx *!
+b0 +!
+bx ,!
+bx -!
+bx .!
+b0 /!
+b0 0!
+bx 1!
+b0 2!
+b0 3!
+b0 4!
+b0 5!
+b0 6!
+b0 7!
+b101110 8!
+b11011 9!
+b10001 :!
+b11 ;!
+b11001 <!
+b1000011111110111011111100011111 =!
+b11110110010111101111000011000011 >!
+1?!
+b1110010 @!
+b1011011110011101001110001001101 A!
+b11110010000010010111101010101000 B!
+b0 C!
+b0 D!
+b0 E!
+b0 F!
+b0 G!
+bx H!
+b0 I!
+b0 J!
+bx K!
+bx L!
+b0 M!
+b0 N!
+bx O!
+bx P!
+b0 Q!
+b0 R!
+0S!
+b0 T!
+b0 U!
+0V!
+b0 W!
+0X!
+bx Y!
+0Z!
+bx [!
+b111110100 \!
+b0 ]!
+b0 ^!
+b0 _!
+b0 `!
+b0 a!
+0b!
+b0 c!
+b0 d!
+b0 e!
+b0 f!
+b0 g!
+0h!
+b0 i!
+b0 j!
+0k!
+b0 l!
+b0 m!
+0n!
+b0 o!
+b0 p!
+0q!
+b0 r!
+0s!
+bx t!
+0u!
+0v!
+bx w!
+bx x!
+b100011 y!
+b100011 z!
+0{!
+$end
+#10
+1!
+1)
+16
+1K
+#20
+0!
+0)
+06
+0K
+#30
+1!
+1)
+16
+1K
+#40
+0!
+0)
+06
+0K
+#50
+1!
+1)
+16
+1K
+#60
+0!
+0)
+06
+0K
+#70
+1!
+1)
+16
+1K
+#80
+0!
+0)
+06
+0K
+#90
+1!
+1)
+16
+1K
+b100100 z!
+b100100 y!
+b10010011 %
+b10111 $
+1#
+0"
+0*
+07
+0L
+1+
+18
+b10111 ,
+b10111 9
+b10010011 -
+b10010011 :
+#100
+0!
+0)
+06
+0K
+#110
+1!
+1)
+16
+1K
+b100101 z!
+b11110110010111101111000011000100 B!
+b100101 y!
+b11010000 %
+b11110 $
+b11110 ,
+b11110 9
+b11010000 -
+b11010000 :
+#120
+0!
+0)
+06
+0K
+#130
+1!
+1)
+16
+1K
+b100110 z!
+b11110110010111101111000011000110 B!
+b100110 y!
+b1001010 %
+b10111 $
+b10111 ,
+b10111 9
+b1001010 -
+b1001010 :
+#140
+0!
+0)
+06
+0K
+#150
+1!
+1)
+16
+1K
+b100111 z!
+b11110110010111101111000011001001 B!
+b100111 y!
+b1 %
+b10110 $
+b10110 ,
+b10110 9
+b1 -
+b1 :
+#160
+0!
+0)
+06
+0K
+#170
+1!
+1)
+16
+1K
+b101000 z!
+b11110110010111101111000011001101 B!
+b101000 y!
+b11110101 %
+b10010 $
+b10010 ,
+b10010 9
+b11110101 -
+b11110101 :
+#180
+0!
+0)
+06
+0K
+#190
+1!
+1)
+16
+1K
+b101001 z!
+b101001 y!
+#200
+0!
+0)
+06
+0K
+#210
+b1011101101110100111001101 >!
+b1010001110101011000010001000010 A!
+b1100100 @!
+0?!
+b1011101101110100111001101 B!
+1!
+1)
+16
+1K
+b11111100110011000111011110001000 >!
+b10010110010001110010111101000111 A!
+b1110010 @!
+1?!
+b11111100110011000111011110001000 B!
+b101010 z!
+b101010 y!
+b1010110 %
+b11000 $
+0#
+0+
+08
+b11000 ,
+b11000 9
+b1010110 -
+b1010110 :
+#220
+0!
+0)
+06
+0K
+#230
+1!
+1)
+16
+1K
+b101011 z!
+b11111100110011000111011110001001 B!
+b101011 y!
+b10110100 %
+b11101 $
+b11101 ,
+b11101 9
+b10110100 -
+b10110100 :
+#240
+0!
+0)
+06
+0K
+#250
+1!
+1)
+16
+1K
+b101100 z!
+b11111100110011000111011110001011 B!
+b101100 y!
+b1101 %
+b11000 $
+b11000 ,
+b11000 9
+b1101 -
+b1101 :
+#260
+0!
+0)
+06
+0K
+#270
+1!
+1)
+16
+1K
+b101101 z!
+b11111100110011000111011110001110 B!
+b101101 y!
+b10010001 %
+b1101 $
+b1101 ,
+b1101 9
+b10010001 -
+b10010001 :
+#280
+0!
+0)
+06
+0K
+#290
+1!
+1)
+16
+1K
+b101110 z!
+b11111100110011000111011110010010 B!
+b101110 y!
+b10111000 %
+b10111 $
+b10111 ,
+b10111 9
+b10111000 -
+b10111000 :
+#300
+0!
+0)
+06
+0K
+#310
+1!
+1)
+16
+1K
+b101111 z!
+b101111 y!
+#320
+0!
+0)
+06
+0K
+#330
+1!
+1)
+16
+1K
+#340
+0!
+0)
+06
+0K
+#350
+1!
+1)
+16
+1K
+#360
+0!
+0)
+06
+0K
+#370
+1!
+1)
+16
+1K
+#380
+0!
+0)
+06
+0K
+#390
+1!
+1)
+16
+1K
+#400
+0!
+0)
+06
+0K
+#410
+1!
+1)
+16
+1K
+b110001 z!
+b110001 y!
+b110011 z!
+b110011 y!
+b10010001101011000101111111111011 B!
+b10010001101011000110000000001101 B!
+b10010001101011000110000000100000 B!
+b11100001011100011101001001001100 B!
+b1100100 \!
+b1 ^!
+b1100100 f!
+b1101100101 g!
+1h!
